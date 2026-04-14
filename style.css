@@ -1,0 +1,110 @@
+/* *{padding:0;
+margin: 0;
+box-sizing:border-box
+}
+
+.grid-container{
+    display:grid;
+    grid-template-columns:100px ;
+
+    grid-auto-rows:200px
+}
+.item-1{background-color:aqua;
+
+}
+.item-2{background-color:beige}
+.item-3{background-color:blue}
+.item-4{background-color:yellow}
+.item-5{background-color:red} */
+
+
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(350px,1fr));
+    gap: 15px;
+}
+h3{color: rgb(31, 31, 234);}
+.products .product img{
+   height: 50vh;
+   width:100px;
+  object-fit:contain;
+  aspect-ratio:1/1;
+  max-width:350px;
+}
+.product:hover{
+    transform: scale(1.05);
+    transition:transform 0.5s;
+}
+.product{
+    box-shadow: rgba(0,0,0,0.40) 0px 5px 15px ;
+    border:solid 1px burlywood;
+    margin: 20px;
+    border-radius: 10px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    position: relative;
+}
+.product-info{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-style: oblique;
+}
+.product button:hover{
+    transform: scale(1.1);
+    transition:transform 0.2s
+}
+button {
+  background-color: rgb(20, 134, 26);
+  border-style:none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration:none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 5px;
+  box-shadow:rgba(0,0,0,0.40) 0px 5px 15px;
+  
+  
+}
+.badge{position: absolute;
+top:10px;
+right:20px;
+background-color: red;
+color: antiquewhite;
+border-radius: 5px;
+}
+.back-to-top svg{
+height: 30px;
+width:40px
+}
+.back-to-top {
+    position: fixed;
+   bottom: 20px;
+   right: 20px;
+   cursor: pointer;
+   z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.category{
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 1rem;
+    grid-column: 1/-1;
+    z-index: 10;
+    border-bottom: 2px solid yellowgreen;
+}
+  
